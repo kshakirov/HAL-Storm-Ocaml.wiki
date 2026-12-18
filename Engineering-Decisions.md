@@ -9,6 +9,7 @@ This is the central registry of architectural decisions and explicit drafts. New
 | [ADR-0001](ADR-0001-Native-OCaml-5) | Migration to native OCaml 5 | Implemented — platform migration |
 | [ADR-0002](ADR-0002-Positional-Markov) | Positional Markov rules for JSON strings | Accepted — string path implemented; caller pending |
 | [ADR-0003](ADR-0003-JSONPath-Structural-Tape) | JSONPath execution over Structural Tape | Draft |
+| [ADR-0004](ADR-0004-Memory-Mapped-Source-Structural-Tape) | Memory-Mapped Source & Structural Tape | Accepted |
 
 The original ADR remains unchanged in `doc/adr/0001-migration-to-native-ocaml5.md`. The Wiki provides a structured reading guide and translation, not a renumbered replacement. Its original status is Approved, July 2026. Some performance claims in that historical text were aspirations, not measurements.
 

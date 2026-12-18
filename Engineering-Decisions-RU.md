@@ -9,6 +9,7 @@
 | [ADR-0001](ADR-0001-Native-OCaml-5-RU) | Переход на нативный OCaml 5 | Implemented — миграция платформы |
 | [ADR-0002](ADR-0002-Positional-Markov-RU) | Позиционные правила Маркова для строк JSON | Accepted — строки реализованы, вызывающий контур впереди |
 | [ADR-0003](ADR-0003-JSONPath-Structural-Tape-RU) | JSONPath над Structural Tape | Draft |
+| [ADR-0004](ADR-0004-Memory-Mapped-Source-Structural-Tape-RU) | Отображение файла и Structural Tape | Accepted |
 
 Исходный ADR сохраняется без изменений: `doc/adr/0001-migration-to-native-ocaml5.md`. Wiki — структурированный путеводитель и перевод, а не перенумерованная замена. Исходный статус — Approved, июль 2026. Заявления исторического текста об отсутствии аллокаций и гарантированных оптимизациях не подтверждены измерениями.
 
